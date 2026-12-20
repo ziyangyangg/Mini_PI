@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "reacher-8400elbow+",
+    "group": "reacher-8400",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 13,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 13,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8400elbow-",
+    "group": "reacher-8400",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8401elbow+",
+    "group": "reacher-8401",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8401elbow-",
+    "group": "reacher-8401",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8402elbow+",
+    "group": "reacher-8402",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8402elbow-",
+    "group": "reacher-8402",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8403elbow+",
+    "group": "reacher-8403",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8403elbow-",
+    "group": "reacher-8403",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8407elbow+",
+    "group": "reacher-8407",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8407elbow-",
+    "group": "reacher-8407",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8409elbow+",
+    "group": "reacher-8409",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8409elbow-",
+    "group": "reacher-8409",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8410elbow+",
+    "group": "reacher-8410",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8410elbow-",
+    "group": "reacher-8410",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 15,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8413elbow+",
+    "group": "reacher-8413",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8413elbow-",
+    "group": "reacher-8413",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8414elbow+",
+    "group": "reacher-8414",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8414elbow-",
+    "group": "reacher-8414",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8416elbow+",
+    "group": "reacher-8416",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 15,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8416elbow-",
+    "group": "reacher-8416",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8417elbow+",
+    "group": "reacher-8417",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8417elbow-",
+    "group": "reacher-8417",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8418elbow+",
+    "group": "reacher-8418",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8418elbow-",
+    "group": "reacher-8418",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8419elbow+",
+    "group": "reacher-8419",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8419elbow-",
+    "group": "reacher-8419",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8420elbow+",
+    "group": "reacher-8420",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8420elbow-",
+    "group": "reacher-8420",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8422elbow+",
+    "group": "reacher-8422",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8422elbow-",
+    "group": "reacher-8422",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8423elbow+",
+    "group": "reacher-8423",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8423elbow-",
+    "group": "reacher-8423",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8424elbow+",
+    "group": "reacher-8424",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8424elbow-",
+    "group": "reacher-8424",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8426elbow+",
+    "group": "reacher-8426",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8426elbow-",
+    "group": "reacher-8426",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8427elbow+",
+    "group": "reacher-8427",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8427elbow-",
+    "group": "reacher-8427",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8428elbow+",
+    "group": "reacher-8428",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8428elbow-",
+    "group": "reacher-8428",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8429elbow+",
+    "group": "reacher-8429",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8429elbow-",
+    "group": "reacher-8429",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8432elbow+",
+    "group": "reacher-8432",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8432elbow-",
+    "group": "reacher-8432",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8433elbow+",
+    "group": "reacher-8433",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8433elbow-",
+    "group": "reacher-8433",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8435elbow+",
+    "group": "reacher-8435",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8435elbow-",
+    "group": "reacher-8435",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8436elbow+",
+    "group": "reacher-8436",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 15,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8436elbow-",
+    "group": "reacher-8436",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 15,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8438elbow+",
+    "group": "reacher-8438",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 14,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8438elbow-",
+    "group": "reacher-8438",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8439elbow+",
+    "group": "reacher-8439",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8439elbow-",
+    "group": "reacher-8439",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8440elbow+",
+    "group": "reacher-8440",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8440elbow-",
+    "group": "reacher-8440",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8441elbow+",
+    "group": "reacher-8441",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8441elbow-",
+    "group": "reacher-8441",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8442elbow+",
+    "group": "reacher-8442",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 15,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8442elbow-",
+    "group": "reacher-8442",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 13,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 13,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8443elbow+",
+    "group": "reacher-8443",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8443elbow-",
+    "group": "reacher-8443",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8446elbow+",
+    "group": "reacher-8446",
+    "split": "train",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8446elbow-",
+    "group": "reacher-8446",
+    "split": "train",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8405elbow+",
+    "group": "reacher-8405",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8405elbow-",
+    "group": "reacher-8405",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8408elbow+",
+    "group": "reacher-8408",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8408elbow-",
+    "group": "reacher-8408",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8415elbow+",
+    "group": "reacher-8415",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8415elbow-",
+    "group": "reacher-8415",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8430elbow+",
+    "group": "reacher-8430",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8430elbow-",
+    "group": "reacher-8430",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8431elbow+",
+    "group": "reacher-8431",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8431elbow-",
+    "group": "reacher-8431",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 14,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8434elbow+",
+    "group": "reacher-8434",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8434elbow-",
+    "group": "reacher-8434",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8444elbow+",
+    "group": "reacher-8444",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8444elbow-",
+    "group": "reacher-8444",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8447elbow+",
+    "group": "reacher-8447",
+    "split": "validation",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8447elbow-",
+    "group": "reacher-8447",
+    "split": "validation",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 17,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8404elbow+",
+    "group": "reacher-8404",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 15,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8404elbow-",
+    "group": "reacher-8404",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 14,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8406elbow+",
+    "group": "reacher-8406",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8406elbow-",
+    "group": "reacher-8406",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8411elbow+",
+    "group": "reacher-8411",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 14,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8411elbow-",
+    "group": "reacher-8411",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 13,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 13,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8412elbow+",
+    "group": "reacher-8412",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8412elbow-",
+    "group": "reacher-8412",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8421elbow+",
+    "group": "reacher-8421",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8421elbow-",
+    "group": "reacher-8421",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8425elbow+",
+    "group": "reacher-8425",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8425elbow-",
+    "group": "reacher-8425",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 16,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8437elbow+",
+    "group": "reacher-8437",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 19,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8437elbow-",
+    "group": "reacher-8437",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8445elbow+",
+    "group": "reacher-8445",
+    "split": "test",
+    "instruction": "elbow+",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold+",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  },
+  {
+    "id": "reacher-8445elbow-",
+    "group": "reacher-8445",
+    "split": "test",
+    "instruction": "elbow-",
+    "success": true,
+    "segments": [
+      {
+        "start": 0,
+        "end": 18,
+        "subtask": "move-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "subtask": "hold-",
+        "evidence": "首次同时满足距离≤0.03米且关节角速度范数≤1弧度每秒"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+# These exact bytes are part of the frozen experiment hashes.
+configs/acceptance.json -text
+configs/experiment_plan.md -text
+configs/repair_plan.json -text
+data/*.jsonl -text
+data/freeze.json -text
+*.npz binary
+*.pdf binary
+*.py text eol=lf
+*.command text eol=lf
+*.sh text eol=lf
+outputs/*.jsonl -text linguist-generated=true
+results/*.jsonl -text linguist-generated=true
+docs/source_guide.html text eol=lf linguist-generated=true
+dataflow_inspector.html text eol=lf linguist-generated=true
+*.csv -text whitespace=cr-at-eol

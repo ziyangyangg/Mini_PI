@@ -1,0 +1,25 @@
+# Local interpreters, Python caches and editor state
+.venv/
+.sim/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.egg-info/
+.ipynb_checkpoints/
+
+# Keep credentials, temporary records and personal scratch runs out of Git.
+.env
+.env.*
+*.pem
+*.key
+*.partial
+*.log
+scratch/
+runs/

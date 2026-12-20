@@ -1,0 +1,7 @@
+{
+ "new_initial_seeds": [9200,9216],
+ "instructions":["elbow+","elbow-"],
+ "steps":32, "reach_m":0.03, "mix":0.10,
+ "settings":["flow_two","flow_one","feedback","feedback_flow"],
+ "prediction":"先用同一网络把执行频率从两步一次改为每步一次。另在训练集终态监督下拟合局部纠偏，预计主要改进来自闭环反馈。只作模拟对照，未承诺混入流动作后能优于反馈。"
+}

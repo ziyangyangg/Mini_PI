@@ -1,0 +1,11 @@
+{
+  "protocol": "mini-pi-route-v2",
+  "geometry_seed": 72319,
+  "train_groups": 80, "validation_groups": 16, "test_groups": 32,
+  "budgets_per_group": 3, "demos_per_problem": 12,
+  "draws_per_problem": 16, "train_seeds": [17, 43, 89],
+  "sampling_seed": 251020, "limit": 4, "flow_steps": 10,
+  "coordinate_tolerance": 0.01, "length_tolerance": 0.01,
+  "grid_per_unit": 200, "ridge": 1e-8,
+  "comparisons": {"A": "continuous, height hidden from budget head", "B": "discrete autoregressive codes", "C": "continuous, height visible to budget head"}
+}

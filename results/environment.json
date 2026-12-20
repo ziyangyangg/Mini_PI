@@ -1,0 +1,6 @@
+{
+  "python": "3.11.17 (main, Oct  3 2026, 00:54:14) [Clang 22.1.3 ]",
+  "device": "arm64",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "backend": "CPython CPU, one process, standard library"
+}

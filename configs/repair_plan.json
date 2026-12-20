@@ -1,0 +1,8 @@
+{
+  "protocol": "posthoc-v1",
+  "geometry_seed": 891354,
+  "sampling_seed": 18204337,
+  "groups": 32,
+  "margin": 1e-7,
+  "prediction": "基于原测试的越界案例，限制首步仿射分布的两个端点。额外使用未出现过的 p，预测越界减少。联合成功率与预算准确率不承诺提高。"
+}

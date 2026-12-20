@@ -1,0 +1,9 @@
+{
+ "version": 1, "seed": 137, "batch": 32, "pretrain": 180, "posttrain": 480,
+ "course_seeds": [17,43,89], "course_batch": 96, "course_updates": 700,
+ "course_draws": 16, "course_limit": 4, "course_integration": 10,
+ "base": {"cameras":1,"image_size":32,"patch_size":16,"vision_width":16,"vision_layers":1,
+ "language_width":24,"expert_width":16,"layers":2,"query_heads":2,"head_dim":8,
+ "state_dim":10,"action_dim":2,"horizon":4,"goal_tokens":2,"subtask_tokens":2,
+ "text_vocab":32,"fast_vocab":96,"fast_tokens":9,"flow_steps":8,"latent_dim":3,"result_dim":2}
+}

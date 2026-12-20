@@ -1,0 +1,254 @@
+{
+  "data": {
+    "status": "PASS",
+    "values": {
+      "groups": 48,
+      "episodes": {
+        "train": 64,
+        "validation": 16,
+        "test": 16
+      },
+      "windows": {
+        "train": 2048,
+        "validation": 512,
+        "test": 512
+      },
+      "frame_hz": 50,
+      "camera": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "state": 10,
+      "action": [
+        4,
+        2
+      ]
+    },
+    "seconds": 0.2710988750040997
+  },
+  "gradients": {
+    "status": "PASS",
+    "values": {
+      "parameters": 21,
+      "max_abs": 3.2428854046528954e-10,
+      "unused_word_grad": 0.0
+    },
+    "seconds": 0.13549704200704582
+  },
+  "attention": {
+    "status": "PASS",
+    "values": {
+      "prefix": [
+        6,
+        16,
+        24
+      ],
+      "kv": [
+        6,
+        16,
+        1,
+        8
+      ],
+      "future_delta": 0.0,
+      "rope_error": 3.4120992253861004e-08,
+      "masked_prob_sum": 0.0,
+      "layers": 2
+    },
+    "seconds": 0.11293533400748856
+  },
+  "flow": {
+    "status": "PASS",
+    "values": {
+      "noisy": [
+        6,
+        4,
+        2
+      ],
+      "fast": [
+        6,
+        9
+      ],
+      "max_codec_error": 0.03996938467025757,
+      "interpolation_error": 1.1920928955078125e-07,
+      "velocity_calls": 8,
+      "caches": 1,
+      "action": [
+        6,
+        4,
+        2
+      ]
+    },
+    "seconds": 0.09542204099125229
+  },
+  "training": {
+    "status": "PASS",
+    "values": {
+      "pretrain": 39,
+      "posttrain": 66,
+      "velocity_grad_norms": {
+        "vision.patch": 0.37446789234542666,
+        "language.0.k": 0.16254598656525457,
+        "language.words": 0.09239707887172699,
+        "expert.time1": 0.05481414124369621,
+        "expert.0.q": 0.13659661121393601,
+        "expert.out": 3.4259944643438285
+      },
+      "optimizer_reload_delta": 0.0
+    },
+    "seconds": 0.2703940409992356
+  },
+  "chain": {
+    "status": "PASS",
+    "values": {
+      "A": {
+        "scores": [
+          0.08462058007717133,
+          0.08462058007717133
+        ],
+        "calls": 10,
+        "lengths": [
+          2
+        ]
+      },
+      "B": {
+        "scores": [
+          29.413721084594727,
+          -18.47556495666504
+        ],
+        "calls": 0,
+        "lengths": [
+          2,
+          3
+        ]
+      },
+      "C": {
+        "scores": [
+          29.42889976501465,
+          -18.503400802612305
+        ],
+        "calls": 10,
+        "lengths": [
+          2,
+          3
+        ]
+      }
+    },
+    "seconds": 0.2215332500054501
+  },
+  "scoring": {
+    "status": "PASS",
+    "values": {
+      "records": 20736,
+      "mismatches": 0,
+      "examples": {
+        "success": {
+          "p": 1.1446,
+          "b": 5.03602977049311,
+          "id": "g11446-0",
+          "draw": 0,
+          "seed": 1123468,
+          "training": 17,
+          "pred": {
+            "answer": 5.2743096351623535,
+            "steps": [
+              {
+                "op": "DOWN",
+                "result": [
+                  -1.1711709916605462,
+                  1.1711709916605462
+                ],
+                "stop": false,
+                "y": -1.1711709916605462
+              },
+              {
+                "op": "OVER",
+                "result": [
+                  -1.1711709916605462,
+                  1.1711709916605462
+                ],
+                "stop": false,
+                "y": -1.1711709916605462
+              },
+              {
+                "op": "EXIT",
+                "result": [
+                  -1.1711709916605462,
+                  1.1711709916605462
+                ],
+                "stop": true,
+                "y": -1.1711709916605462
+              }
+            ]
+          },
+          "error": 0.0009006797378345865
+        },
+        "budget": {
+          "p": 0.9761,
+          "b": 4.753801088401916,
+          "id": "g9761-1",
+          "draw": 12,
+          "seed": 1124460,
+          "training": 17,
+          "pred": {
+            "answer": 4.752445220947266,
+            "steps": [
+              {
+                "op": "DOWN",
+                "result": [
+                  -0.9700142099365104,
+                  0.9700142099365104
+                ],
+                "stop": false,
+                "y": -0.9700142099365104
+              },
+              {
+                "op": "OVER",
+                "result": [
+                  -0.9700142099365104,
+                  0.9700142099365104
+                ],
+                "stop": false,
+                "y": -0.9700142099365104
+              },
+              {
+                "op": "EXIT",
+                "result": [
+                  -0.9700142099365104,
+                  0.9700142099365104
+                ],
+                "stop": true,
+                "y": -0.9700142099365104
+              }
+            ]
+          },
+          "error": 0.00021065428783728635
+        }
+      }
+    },
+    "seconds": 0.5973339159972966
+  },
+  "robot": {
+    "status": "PASS",
+    "values": {
+      "samples": 128,
+      "interventions": {
+        "camera_off": {
+          "skill_changes": 3,
+          "action_mae": 0.14056554163658896
+        },
+        "state_off": {
+          "skill_changes": 53,
+          "action_mae": 0.14831296997027582
+        },
+        "swap_instruction": {
+          "skill_changes": 127,
+          "action_mae": 0.07416091165026725
+        }
+      },
+      "verified_closed_loop": 128
+    },
+    "seconds": 0.3728389589814469
+  }
+}

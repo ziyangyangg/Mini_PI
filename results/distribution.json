@@ -1,0 +1,174 @@
+[
+  {
+    "setting": "A",
+    "split": "validation",
+    "n": 2304,
+    "up": 1174,
+    "within_range": 2292,
+    "mean_in_range": 0.9992993166487889,
+    "bins": [
+      434,
+      484,
+      477,
+      461,
+      436
+    ],
+    "joint_bins": [
+      217,
+      300,
+      425,
+      247,
+      207
+    ],
+    "both_legal": 144,
+    "problem_seed_pairs": 144,
+    "error_counts": {
+      "budget": 896,
+      "ok": 1396,
+      "range": 12
+    }
+  },
+  {
+    "setting": "B",
+    "split": "validation",
+    "n": 2304,
+    "up": 1174,
+    "within_range": 2304,
+    "mean_in_range": 0.9981966145833333,
+    "bins": [
+      430,
+      489,
+      484,
+      444,
+      457
+    ],
+    "joint_bins": [
+      430,
+      465,
+      457,
+      413,
+      457
+    ],
+    "both_legal": 144,
+    "problem_seed_pairs": 144,
+    "error_counts": {
+      "ok": 2222,
+      "budget": 82
+    }
+  },
+  {
+    "setting": "C",
+    "split": "validation",
+    "n": 2304,
+    "up": 1174,
+    "within_range": 2292,
+    "mean_in_range": 0.9992993166487889,
+    "bins": [
+      434,
+      484,
+      477,
+      461,
+      436
+    ],
+    "joint_bins": [
+      434,
+      455,
+      451,
+      429,
+      436
+    ],
+    "both_legal": 144,
+    "problem_seed_pairs": 144,
+    "error_counts": {
+      "ok": 2205,
+      "budget": 87,
+      "range": 12
+    }
+  },
+  {
+    "setting": "A",
+    "split": "test",
+    "n": 4608,
+    "up": 2281,
+    "within_range": 4582,
+    "mean_in_range": 0.9968706602694845,
+    "bins": [
+      888,
+      993,
+      917,
+      927,
+      857
+    ],
+    "joint_bins": [
+      486,
+      546,
+      782,
+      486,
+      417
+    ],
+    "both_legal": 283,
+    "problem_seed_pairs": 288,
+    "error_counts": {
+      "budget": 1865,
+      "ok": 2717,
+      "range": 26
+    }
+  },
+  {
+    "setting": "B",
+    "split": "test",
+    "n": 4608,
+    "up": 2281,
+    "within_range": 4608,
+    "mean_in_range": 0.9958561197916667,
+    "bins": [
+      867,
+      1023,
+      929,
+      902,
+      887
+    ],
+    "joint_bins": [
+      867,
+      993,
+      868,
+      854,
+      887
+    ],
+    "both_legal": 288,
+    "problem_seed_pairs": 288,
+    "error_counts": {
+      "ok": 4469,
+      "budget": 139
+    }
+  },
+  {
+    "setting": "C",
+    "split": "test",
+    "n": 4608,
+    "up": 2281,
+    "within_range": 4582,
+    "mean_in_range": 0.9968706602694845,
+    "bins": [
+      888,
+      993,
+      917,
+      927,
+      857
+    ],
+    "joint_bins": [
+      888,
+      961,
+      864,
+      880,
+      857
+    ],
+    "both_legal": 288,
+    "problem_seed_pairs": 288,
+    "error_counts": {
+      "ok": 4450,
+      "budget": 132,
+      "range": 26
+    }
+  }
+]

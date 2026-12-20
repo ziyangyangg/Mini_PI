@@ -1,0 +1,289 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mini_PI · 数据流验收</title><style>
+    *{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:#193348;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+    main{max-width:1010px;margin:auto;padding:32px 24px 80px}a{color:#00665e}header,.row,nav,.legend,.pair,.metrics{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+    h1,h2{line-height:1.3;margin:32px 0 12px}h1{font-size:clamp(25px,4vw,39px)}h2{font-size:24px}
+    p,header,small{color:#4a6473}p{margin:10px 0 16px}header{font-size:14px}header b{letter-spacing:2px}
+    nav{justify-content:start;gap:6px}label{cursor:pointer;padding:7px 14px;font-size:15px;border:1px solid #c3d8d9;border-radius:20px}
+    input{position:absolute;opacity:0}article{display:none}#t0:checked~#case0,#t1:checked~#case1,#t2:checked~#case2{display:block}
+    #t0:checked~nav label[for=t0],#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2]{background:#00665e;color:white}
+    input:focus-visible~nav{outline:2px solid #23609a}.card,details{border:1px solid #d5e2e3;padding:20px;background:white;border-radius:13px}
+    .pair{align-items:stretch}.pair section{flex:1 1 345px}.card p,.legend{font-size:14px}.card p:last-child{margin:0}svg{width:100%;display:block;margin:8px auto 14px}
+    .metrics{border-block:1px solid #bed6d6;padding:13px 0;margin:18px 0}.metrics b,summary b{color:#00665e}
+    details{margin:7px 0;padding:12px 16px}summary{cursor:pointer;font-size:15px}pre{overflow:auto;background:#edf4f4;padding:12px;max-height:440px;font-size:13px}
+    .legend>div{flex:1 1 135px}footer{margin-top:26px;font-size:14px}
+    </style><main><header><b>MINI_PI　/　神经实验</b><span><a href="report.pdf">完整报告</a>　<a href="README.zh-CN.md">复现说明</a></span></header>
+    <h1>算对了长度，为什么整条链还会错？</h1><p>选择一对真实预测。两组沿同一高度绕障，额外插入共线检查点不改变总长度。预算够时应直接停止，超出才需要中间点。</p>
+    <input type="radio" name="examples" id="t0" checked><input type="radio" name="examples" id="t1" ><input type="radio" name="examples" id="t2" ><nav><label for="t0">C 修正了分支</label><label for="t1">C 在边界出错</label><label for="t2">两组都通过</label></nav><article id="case0"><p>题目 g11446-0　·　p = 1.1446　·　预算 5.036030　·　训练种子 17　·　采样种子 1123476</p>
+        <div class="pair"><section class="card"><div class="row"><b>A　遮住高度</b><strong style="color:#ab431c">首错 budget</strong></div>
+    <svg viewBox="0 0 440 252" role="img" aria-label="同高路径示意，黑色方块为障碍">
+    <path d="M10 126H430" stroke="#cfdbdf" stroke-dasharray="5 4"/>
+    <rect x="176.5" y="82.5" width="87" height="87" rx="1" fill="#233d50"/>
+    <text x="220" y="131" fill="white" text-anchor="middle" font-size="14">障碍</text>
+    <polyline points="33.420,126.000 133.000,41.118 220.000,41.118 307.000,41.118 406.580,126.000" fill="none" stroke="#ab431c" stroke-width="3.6"/><g fill="#ab431c"><circle cx="33.41979999999998" cy="126" r="5"/><circle cx="133" cy="41.118343402521546" r="5"/><circle cx="220" cy="41.118343402521546" r="5"/><circle cx="307" cy="41.118343402521546" r="5"/><circle cx="406.5802" cy="126" r="5"/></g>
+    <g text-anchor="middle" fill="#345266"><text x="33.41979999999998" y="150">S</text><text x="406.5802" y="150">G</text></g></svg>
+    <b>UP → OVER → EXIT · STOP</b><p>纵坐标 +0.975651　·　应选 WITHIN</p>
+    <p>真实长度 5.007992　·　预测 5.009646</p></section><section class="card"><div class="row"><b>C　传入高度</b><strong style="color:#007164">整链通过</strong></div>
+    <svg viewBox="0 0 440 252" role="img" aria-label="同高路径示意，黑色方块为障碍">
+    <path d="M10 126H430" stroke="#cfdbdf" stroke-dasharray="5 4"/>
+    <rect x="176.5" y="82.5" width="87" height="87" rx="1" fill="#233d50"/>
+    <text x="220" y="131" fill="white" text-anchor="middle" font-size="14">障碍</text>
+    <polyline points="33.420,126.000 133.000,41.118 307.000,41.118 406.580,126.000" fill="none" stroke="#007164" stroke-width="3.6"/><g fill="#007164"><circle cx="33.41979999999998" cy="126" r="5"/><circle cx="133" cy="41.118343402521546" r="5"/><circle cx="307" cy="41.118343402521546" r="5"/><circle cx="406.5802" cy="126" r="5"/></g>
+    <g text-anchor="middle" fill="#345266"><text x="33.41979999999998" y="150">S</text><text x="406.5802" y="150">G</text></g></svg>
+    <b>UP → WITHIN · STOP</b><p>纵坐标 +0.975651　·　应选 WITHIN</p>
+    <p>真实长度 5.007992　·　预测 5.009646</p></section></div></article><article id="case1"><p>题目 g9761-2　·　p = 0.9761　·　预算 4.928473　·　训练种子 17　·　采样种子 1124604</p>
+        <div class="pair"><section class="card"><div class="row"><b>A　遮住高度</b><strong style="color:#007164">整链通过</strong></div>
+    <svg viewBox="0 0 440 252" role="img" aria-label="同高路径示意，黑色方块为障碍">
+    <path d="M10 126H430" stroke="#cfdbdf" stroke-dasharray="5 4"/>
+    <rect x="176.5" y="82.5" width="87" height="87" rx="1" fill="#233d50"/>
+    <text x="220" y="131" fill="white" text-anchor="middle" font-size="14">障碍</text>
+    <polyline points="48.079,126.000 133.000,220.881 307.000,220.881 391.921,126.000" fill="none" stroke="#007164" stroke-width="3.6"/><g fill="#007164"><circle cx="48.07929999999999" cy="126" r="5"/><circle cx="133" cy="220.8810850471924" r="5"/><circle cx="307" cy="220.8810850471924" r="5"/><circle cx="391.9207" cy="126" r="5"/></g>
+    <g text-anchor="middle" fill="#345266"><text x="48.07929999999999" y="150">S</text><text x="391.9207" y="150">G</text></g></svg>
+    <b>DOWN → WITHIN · STOP</b><p>纵坐标 -1.090587　·　应选 WITHIN</p>
+    <p>真实长度 4.927218　·　预测 4.928017</p></section><section class="card"><div class="row"><b>C　传入高度</b><strong style="color:#ab431c">首错 budget</strong></div>
+    <svg viewBox="0 0 440 252" role="img" aria-label="同高路径示意，黑色方块为障碍">
+    <path d="M10 126H430" stroke="#cfdbdf" stroke-dasharray="5 4"/>
+    <rect x="176.5" y="82.5" width="87" height="87" rx="1" fill="#233d50"/>
+    <text x="220" y="131" fill="white" text-anchor="middle" font-size="14">障碍</text>
+    <polyline points="48.079,126.000 133.000,220.881 220.000,220.881 307.000,220.881 391.921,126.000" fill="none" stroke="#ab431c" stroke-width="3.6"/><g fill="#ab431c"><circle cx="48.07929999999999" cy="126" r="5"/><circle cx="133" cy="220.8810850471924" r="5"/><circle cx="220" cy="220.8810850471924" r="5"/><circle cx="307" cy="220.8810850471924" r="5"/><circle cx="391.9207" cy="126" r="5"/></g>
+    <g text-anchor="middle" fill="#345266"><text x="48.07929999999999" y="150">S</text><text x="391.9207" y="150">G</text></g></svg>
+    <b>DOWN → OVER → EXIT · STOP</b><p>纵坐标 -1.090587　·　应选 WITHIN</p>
+    <p>真实长度 4.927218　·　预测 4.928017</p></section></div></article><article id="case2"><p>题目 g11446-0　·　p = 1.1446　·　预算 5.036030　·　训练种子 17　·　采样种子 1123468</p>
+        <div class="pair"><section class="card"><div class="row"><b>A　遮住高度</b><strong style="color:#007164">整链通过</strong></div>
+    <svg viewBox="0 0 440 252" role="img" aria-label="同高路径示意，黑色方块为障碍">
+    <path d="M10 126H430" stroke="#cfdbdf" stroke-dasharray="5 4"/>
+    <rect x="176.5" y="82.5" width="87" height="87" rx="1" fill="#233d50"/>
+    <text x="220" y="131" fill="white" text-anchor="middle" font-size="14">障碍</text>
+    <polyline points="33.420,126.000 133.000,227.892 220.000,227.892 307.000,227.892 406.580,126.000" fill="none" stroke="#007164" stroke-width="3.6"/><g fill="#007164"><circle cx="33.41979999999998" cy="126" r="5"/><circle cx="133" cy="227.8918762744675" r="5"/><circle cx="220" cy="227.8918762744675" r="5"/><circle cx="307" cy="227.8918762744675" r="5"/><circle cx="406.5802" cy="126" r="5"/></g>
+    <g text-anchor="middle" fill="#345266"><text x="33.41979999999998" y="150">S</text><text x="406.5802" y="150">G</text></g></svg>
+    <b>DOWN → OVER → EXIT · STOP</b><p>纵坐标 -1.171171　·　应选 OVER</p>
+    <p>真实长度 5.275210　·　预测 5.274310</p></section><section class="card"><div class="row"><b>C　传入高度</b><strong style="color:#007164">整链通过</strong></div>
+    <svg viewBox="0 0 440 252" role="img" aria-label="同高路径示意，黑色方块为障碍">
+    <path d="M10 126H430" stroke="#cfdbdf" stroke-dasharray="5 4"/>
+    <rect x="176.5" y="82.5" width="87" height="87" rx="1" fill="#233d50"/>
+    <text x="220" y="131" fill="white" text-anchor="middle" font-size="14">障碍</text>
+    <polyline points="33.420,126.000 133.000,227.892 220.000,227.892 307.000,227.892 406.580,126.000" fill="none" stroke="#007164" stroke-width="3.6"/><g fill="#007164"><circle cx="33.41979999999998" cy="126" r="5"/><circle cx="133" cy="227.8918762744675" r="5"/><circle cx="220" cy="227.8918762744675" r="5"/><circle cx="307" cy="227.8918762744675" r="5"/><circle cx="406.5802" cy="126" r="5"/></g>
+    <g text-anchor="middle" fill="#345266"><text x="33.41979999999998" y="150">S</text><text x="406.5802" y="150">G</text></g></svg>
+    <b>DOWN → OVER → EXIT · STOP</b><p>纵坐标 -1.171171　·　应选 OVER</p>
+    <p>真实长度 5.275210　·　预测 5.274310</p></section></div></article>
+    <div class="metrics"><div><b>A　62.83%</b>　2895 / 4608</div><div><b>B　99.44%</b>　4582 / 4608</div><div><b>C　99.18%</b>　4570 / 4608</div></div><p>上表为整链与答案的联合成功率。B 使用离散网格。A 和 C 共享方向与高度网络，C 可以读到本次高度。训练和测试使用分离的母题。</p>
+    <h2>逐段检查实际数据流</h2><p>展开每一项查看数值。此处展示验收快照，双击同目录的「run_checks.command」可重新检查。</p><details><summary><b>01　data</b>　分组与切窗 · 48 组 · 训练 2048 窗 · 图像 [1, 32, 32, 3] · 动作 [4, 2]</summary><pre>{
+  &quot;groups&quot;: 48,
+  &quot;episodes&quot;: {
+    &quot;train&quot;: 64,
+    &quot;validation&quot;: 16,
+    &quot;test&quot;: 16
+  },
+  &quot;windows&quot;: {
+    &quot;train&quot;: 2048,
+    &quot;validation&quot;: 512,
+    &quot;test&quot;: 512
+  },
+  &quot;frame_hz&quot;: 50,
+  &quot;camera&quot;: [
+    1,
+    32,
+    32,
+    3
+  ],
+  &quot;state&quot;: 10,
+  &quot;action&quot;: [
+    4,
+    2
+  ]
+}</pre></details><details><summary><b>02　gradients</b>　手写反传 · 21 个差分检查 · 最大绝对差 3.24e-10</summary><pre>{
+  &quot;parameters&quot;: 21,
+  &quot;max_abs&quot;: 3.2428854046528954e-10,
+  &quot;unused_word_grad&quot;: 0.0
+}</pre></details><details><summary><b>03　attention</b>　注意力 · 前缀 [6, 16, 24] · 键值 [6, 16, 1, 8] · 未来扰动 0</summary><pre>{
+  &quot;prefix&quot;: [
+    6,
+    16,
+    24
+  ],
+  &quot;kv&quot;: [
+    6,
+    16,
+    1,
+    8
+  ],
+  &quot;future_delta&quot;: 0.0,
+  &quot;rope_error&quot;: 3.4120992253861004e-08,
+  &quot;masked_prob_sum&quot;: 0.0,
+  &quot;layers&quot;: 2
+}</pre></details><details><summary><b>04　flow</b>　动作流 · 编码 [6, 9] · 8 次速度求值共用 1 份缓存</summary><pre>{
+  &quot;noisy&quot;: [
+    6,
+    4,
+    2
+  ],
+  &quot;fast&quot;: [
+    6,
+    9
+  ],
+  &quot;max_codec_error&quot;: 0.03996938467025757,
+  &quot;interpolation_error&quot;: 1.1920928955078125e-07,
+  &quot;velocity_calls&quot;: 8,
+  &quot;caches&quot;: 1,
+  &quot;action&quot;: [
+    6,
+    4,
+    2
+  ]
+}</pre></details><details><summary><b>05　training</b>　训练恢复 · 视觉梯度范数 0.37447 · 重载后参数差 0</summary><pre>{
+  &quot;pretrain&quot;: 39,
+  &quot;posttrain&quot;: 66,
+  &quot;velocity_grad_norms&quot;: {
+    &quot;vision.patch&quot;: 0.37446789234542666,
+    &quot;language.0.k&quot;: 0.16254598656525457,
+    &quot;language.words&quot;: 0.09239707887172699,
+    &quot;expert.time1&quot;: 0.05481414124369621,
+    &quot;expert.0.q&quot;: 0.13659661121393601,
+    &quot;expert.out&quot;: 3.4259944643438285
+  },
+  &quot;optimizer_reload_delta&quot;: 0.0
+}</pre></details><details><summary><b>06　chain</b>　预算决策 · 高度从 0.8 变为 1.2 · A 分数 0.085 → 0.085 · C 分数 29.429 → -18.503</summary><pre>{
+  &quot;A&quot;: {
+    &quot;scores&quot;: [
+      0.08462058007717133,
+      0.08462058007717133
+    ],
+    &quot;calls&quot;: 10,
+    &quot;lengths&quot;: [
+      2
+    ]
+  },
+  &quot;B&quot;: {
+    &quot;scores&quot;: [
+      29.413721084594727,
+      -18.47556495666504
+    ],
+    &quot;calls&quot;: 0,
+    &quot;lengths&quot;: [
+      2,
+      3
+    ]
+  },
+  &quot;C&quot;: {
+    &quot;scores&quot;: [
+      29.42889976501465,
+      -18.503400802612305
+    ],
+    &quot;calls&quot;: 10,
+    &quot;lengths&quot;: [
+      2,
+      3
+    ]
+  }
+}</pre></details><details><summary><b>07　scoring</b>　独立核算 · 20,736 条预测 · 0 处分歧</summary><pre>{
+  &quot;records&quot;: 20736,
+  &quot;mismatches&quot;: 0,
+  &quot;examples&quot;: {
+    &quot;success&quot;: {
+      &quot;p&quot;: 1.1446,
+      &quot;b&quot;: 5.03602977049311,
+      &quot;id&quot;: &quot;g11446-0&quot;,
+      &quot;draw&quot;: 0,
+      &quot;seed&quot;: 1123468,
+      &quot;training&quot;: 17,
+      &quot;pred&quot;: {
+        &quot;answer&quot;: 5.2743096351623535,
+        &quot;steps&quot;: [
+          {
+            &quot;op&quot;: &quot;DOWN&quot;,
+            &quot;result&quot;: [
+              -1.1711709916605462,
+              1.1711709916605462
+            ],
+            &quot;stop&quot;: false,
+            &quot;y&quot;: -1.1711709916605462
+          },
+          {
+            &quot;op&quot;: &quot;OVER&quot;,
+            &quot;result&quot;: [
+              -1.1711709916605462,
+              1.1711709916605462
+            ],
+            &quot;stop&quot;: false,
+            &quot;y&quot;: -1.1711709916605462
+          },
+          {
+            &quot;op&quot;: &quot;EXIT&quot;,
+            &quot;result&quot;: [
+              -1.1711709916605462,
+              1.1711709916605462
+            ],
+            &quot;stop&quot;: true,
+            &quot;y&quot;: -1.1711709916605462
+          }
+        ]
+      },
+      &quot;error&quot;: 0.0009006797378345865
+    },
+    &quot;budget&quot;: {
+      &quot;p&quot;: 0.9761,
+      &quot;b&quot;: 4.753801088401916,
+      &quot;id&quot;: &quot;g9761-1&quot;,
+      &quot;draw&quot;: 12,
+      &quot;seed&quot;: 1124460,
+      &quot;training&quot;: 17,
+      &quot;pred&quot;: {
+        &quot;answer&quot;: 4.752445220947266,
+        &quot;steps&quot;: [
+          {
+            &quot;op&quot;: &quot;DOWN&quot;,
+            &quot;result&quot;: [
+              -0.9700142099365104,
+              0.9700142099365104
+            ],
+            &quot;stop&quot;: false,
+            &quot;y&quot;: -0.9700142099365104
+          },
+          {
+            &quot;op&quot;: &quot;OVER&quot;,
+            &quot;result&quot;: [
+              -0.9700142099365104,
+              0.9700142099365104
+            ],
+            &quot;stop&quot;: false,
+            &quot;y&quot;: -0.9700142099365104
+          },
+          {
+            &quot;op&quot;: &quot;EXIT&quot;,
+            &quot;result&quot;: [
+              -0.9700142099365104,
+              0.9700142099365104
+            ],
+            &quot;stop&quot;: true,
+            &quot;y&quot;: -0.9700142099365104
+          }
+        ]
+      },
+      &quot;error&quot;: 0.00021065428783728635
+    }
+  }
+}</pre></details><details><summary><b>08　robot</b>　原生仿真记录 · 128 个闭环回合 · 改指令后技能变化 127/128</summary><pre>{
+  &quot;samples&quot;: 128,
+  &quot;interventions&quot;: {
+    &quot;camera_off&quot;: {
+      &quot;skill_changes&quot;: 3,
+      &quot;action_mae&quot;: 0.14056554163658896
+    },
+    &quot;state_off&quot;: {
+      &quot;skill_changes&quot;: 53,
+      &quot;action_mae&quot;: 0.14831296997027582
+    },
+    &quot;swap_instruction&quot;: {
+      &quot;skill_changes&quot;: 127,
+      &quot;action_mae&quot;: 0.07416091165026725
+    }
+  },
+  &quot;verified_closed_loop&quot;: 128
+}</pre></details>
+    <h2>仿真里，末端能留在目标附近吗？</h2><p>原生 MuJoCo Reacher 的独立扩展。四组使用相同初态与指令，末步同时检查距离和肘部方向。只画执行后真正记录的点。</p><div class="card"><p>初态 9200　·　elbow+　·　纵轴为距离（mm），横轴为仿真步数</p>
+    <svg viewBox="0 0 800 300" role="img" aria-label="四种策略在原生 Reacher 上的距离变化">
+    <g fill="#526875" font-size="15"><path d="M55 260.0h710" stroke="#d9e4e4"/><text x="45" y="265.0" text-anchor="end">0</text><path d="M55 180.0h710" stroke="#d9e4e4"/><text x="45" y="185.0" text-anchor="end">100</text><path d="M55 100.0h710" stroke="#d9e4e4"/><text x="45" y="105.0" text-anchor="end">200</text><path d="M55 20.0h710" stroke="#d9e4e4"/><text x="45" y="25.0" text-anchor="end">300</text><text x="55" y="287" text-anchor="middle">0</text><text x="231" y="287" text-anchor="middle">8</text><text x="407" y="287" text-anchor="middle">16</text><text x="583" y="287" text-anchor="middle">24</text><text x="759" y="287" text-anchor="middle">32</text></g>
+    <path d="M55 236h710" stroke="#69818b" stroke-dasharray="5 4"/><text x="60" y="228" fill="#456273" font-size="15">30 mm</text>
+    <polyline points="99,92.664 143,106.529 187,129.698 231,157.701 275,190.169 319,229.921 363,234.926 407,185.537 451,137.344 495,103.802 539,85.300 583,78.442 627,75.703 671,76.613 715,81.340 759,91.043" fill="none" stroke="#9c4929" stroke-width="3" /><polyline points="77,88.522 99,95.075 121,106.453 143,121.606 165,141.409 187,163.509 209,184.795 231,204.689 253,223.023 275,238.069 297,241.444 319,226.946 341,206.488 363,185.705 385,163.562 407,139.602 429,117.591 451,99.964 473,88.764 495,82.226 517,77.453 539,74.085 561,72.596 583,73.086 605,74.614 627,76.956 649,80.440 671,84.915 693,90.353 715,96.679 737,103.491 759,108.413" fill="none" stroke="#cf8212" stroke-width="3" /><polyline points="77,89.303 99,97.146 121,112.450 143,133.433 165,155.231 187,175.300 209,192.580 231,206.869 253,218.389 275,227.529 297,234.708 319,240.309 341,244.661 363,248.032 385,250.638 407,252.650 429,254.201 451,255.395 473,256.312 495,257.015 517,257.551 539,257.959 561,258.268 583,258.500 605,258.674 627,258.804 649,258.900 671,258.971 693,259.024 715,259.064 737,259.093 759,259.115" fill="none" stroke="#007164" stroke-width="3" /><polyline points="77,89.221 99,96.680 121,111.233 143,131.728 165,153.771 187,174.451 209,192.328 231,207.149 253,219.066 275,228.530 297,236.098 319,242.074 341,246.664 363,250.111 385,252.793 407,254.858 429,256.244 451,257.132 473,257.605 495,257.858 517,258.117 539,258.346 561,258.540 583,258.710 605,258.846 627,258.935 649,259.013 671,259.086 693,259.145 715,259.165 737,259.152 759,259.161" fill="none" stroke="#6c5ea5" stroke-width="3" stroke-dasharray="6 5"/></svg><div class="legend"><div><b style="color:#9c4929">两步一采样</b><br>本例 211.20 mm<br>共 0/32 通过</div><div><b style="color:#cf8212">每步采样</b><br>本例 189.48 mm<br>共 0/32 通过</div><div><b style="color:#007164">技能加反馈</b><br>本例 1.11 mm<br>共 32/32 通过</div><div><b style="color:#6c5ea5">反馈混合流</b><br>本例 1.05 mm<br>共 32/32 通过</div></div></div>
+    <p>两条反馈曲线几乎重合。反馈控制器额外使用了训练轨迹的终态监督与关节结构，混合 10% 流动作没有提高通过率。</p>
+    <footer><a href="results/net_summary.csv">分组指标</a>　<a href="results/dataflow_all.json">八段原始检查</a>　<a href="results/reacher_compare.json">四组闭环汇总</a></footer></main></html>

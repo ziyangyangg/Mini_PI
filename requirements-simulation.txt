@@ -1,0 +1,4 @@
+# Isolated environment for native camera rendering and closed-loop evaluation.
+numpy==2.4.6
+gymnasium==1.4.0
+mujoco==3.15.0
